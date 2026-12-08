@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/character_list_screen.dart';
+import 'screens/home_screen.dart';
 
 // Entry point of the Flutter application.
 void main() {
@@ -21,8 +21,8 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      // Set CharacterListScreen as the root/home screen.
-      home: const CharacterListScreen(title: 'Rick and Morty Characters'),
+      // Set HomeScreen as the root screen.
+      home: const HomeScreen(),
     );
   }
 }

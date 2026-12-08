@@ -138,6 +138,15 @@ class _CharacterListScreenState extends State<CharacterListScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.title),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.home),
+            tooltip: 'Home',
+            onPressed: () {
+              Navigator.popUntil(context, (route) => route.isFirst);
+            },
+          ),
+        ],
         // Persistent search bar pinned inside the app bar bottom slot.
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(60),
